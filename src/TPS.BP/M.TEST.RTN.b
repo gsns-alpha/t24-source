@@ -4,7 +4,7 @@ SUBROUTINE M.TEST.RTN(RET.VAL)
 $INSERT I_COMMON
 $INSERT I_EQUATE
 
-RET.VAL = "Hello World - Routine - Dec26"
+RET.VAL = "Hello World - Routine - Dec26 12:30PM"
 CRT RET.VAL
 
 RETURN
